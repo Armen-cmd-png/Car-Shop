@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+
+<body>
+
+  <div class="top-header">
+    <div class="head-info location-info">
+      <i class="fa-solid fa-location-dot"></i>
+      <p>Россия, Москва, 38КМ МКАД, 6Бс1</p>
+    </div>
+
+    <div class="head-info time-info">
+      <i class="fa-solid fa-clock"></i>
+      <p>Время работы: с 08:00 до 21:00</p>
+    </div>
+
+    <div class="head-info whatsapp-info">
+      <i class="fa-brands fa-whatsapp"></i>
+      <p>Whatsapp</p>
+    </div>
+  </div>
+
+  <!-- Location Modal -->
+  <div id="locationModal" class="custom-modal">
+    <div class="custom-modal-content">
+      <span class="custom-close location-close">&times;</span>
+      <h2>Наш адрес</h2>
+      <p><strong>Россия, Москва, 38КМ МКАД, 6Бс1</strong></p>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2244.137215722866!2d37.61729931593057!3d55.755826980556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b54a5b1b54a5b1%3A0x1b54a5b1b54a5b1!2z0JzQvtGB0LrQstCw!5e0!3m2!1sru!2sru!4v1620000000000!5m2!1sru!2sru"
+          width="100%" height="200" style="border:0; border-radius: 8px; margin: 15px 0;" allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+      <button class="whatsapp-btn" onclick="openWhatsApp()">
+        Написать в WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- Time Modal -->
+  <div id="customModal" class="custom-modal">
+    <div class="custom-modal-content">
+      <span class="custom-close time-close">&times;</span>
+      <h2>Часы работы</h2>
+      <ul>
+        <li>Понедельник: 08:00 – 21:00</li>
+        <li>Вторник: 08:00 – 21:00</li>
+        <li>Среда: 08:00 – 21:00</li>
+        <li>Четверг: 08:00 – 21:00</li>
+        <li>Пятница: 08:00 – 21:00</li>
+        <li>Суббота: 09:00 – 18:00</li>
+        <li>Воскресенье: выходной</li>
+      </ul>
+      <button class="whatsapp-btn" onclick="openWhatsApp()">
+        Написать в WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- WhatsApp Modal -->
+  <div id="whatsappModal" class="custom-modal">
+    <div class="custom-modal-content">
+      <span class="custom-close whatsapp-close">&times;</span>
+      <h2>Свяжитесь с нами через WhatsApp</h2>
+      <div class="whatsapp-info">
+        <i class="fa-brands fa-whatsapp" style="font-size: 48px; color: #25D366; margin: 15px 0;"></i>
+        <p>Мы доступны в WhatsApp для консультаций и записи</p>
+        <p><strong>Часы работы в WhatsApp:</strong></p>
+        <p>Пн-Пт: 08:00 – 21:00</p>
+        <p>Сб: 09:00 – 18:00</p>
+      </div>
+      <button class="whatsapp-btn" onclick="openWhatsApp()">
+        <i class="fa-brands fa-whatsapp"></i>
+        Открыть WhatsApp
+      </button>
+    </div>
+  </div>
+
+
+
+
+  <!-- ==== HEADER ==== -->
+
+  <header>
+
+    <div class="logo">
+      <h3>🏎️</h3>
+      <h1>ABC AUTO</h1>
+      <span></span>
+    </div>
+    <div class="garant">
+      <span>10 лет</span>
+      <h3>перевосходим <br>ваши ожиданий</h3>
+    </div>
+    <nav class="navbar">
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="#">Подбор авто</a></li>
+        <li class="nav-item"><a href="#about">О компании</a></li>
+        <li class="nav-item"><a href="#">Техцентр</a></li>
+        <li class="nav-item"><a href="#">Отзывы</a></li>
+        <li class="nav-item"><a href="#">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="burger" id="burger">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    </div>
+
+
+    <div class="contact">
+      <i class="fa-solid fa-phone"></i>
+      <div class="phone">
+        <h4>+7 (800) 551-94-31</h4>
+        <p>+7 (495) 2929-18-67</p>
+      </div>
+      <button>ОБРАТНЫЙ ЗВОНОК</button>
+    </div>
+
+  </header>
+
+
+
+  <!-- ====== BOTTOM HEADER ====== -->
+
+  <div class="bottom-header">
+    <select name="" id="">
+      <option value="">КАТАЛОГ АВТО</option>
+    </select>
+    <select name="" id="">
+      <option value="">АВТО С ПРОБЕШОМ</option>
+    </select>
+    <select name="" id="">
+      <option value="">КРЕДИТ И РАССРОЧКА</option>
+    </select>
+    <select name="" id="">
+      <option value="">СПЕЦПРЕДЛОЖЕНИЯ</option>
+    </select>
+    <select name="" id="">
+      <option value="">ТАКСИ В КРЕДИТ</option>
+    </select>
+    <div class="bottom-icon">
+      <i class="fa-regular fa-heart"></i>
+      <i class="fa-solid fa-square-poll-vertical"></i>
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+  </div>
+
+
+  <!-- ===== BANNER ===== -->
+  <div class="banner">
+
+    <div class="banner-content">
+      <span class="stock">Осталось всего 10 авто!</span>
+      <h1>Грандиозная распродажа<br>тестового парка!</h1>
+      <p>Узнай свою цену!</p>
+    </div>
+
+    <div class="banner-cars">
+      <img src="banner-image/car1.png" alt="Kia Rio" class="car main-car">
+      <img src="banner-image/car2.png" alt="RAV4" class="car mid-car">
+      <img src="banner-image/car3.png" alt="VW Polo" class="car back-car">
+    </div>
+
+  </div>
+
+
+
+
+  <div class="car-filter">
+    <div class="car-logos">
+      <div class="brand"><img src="brands-image/004635901a417e8e322e1ab432e0d726cd6d245b.png" alt="Faw">
+        <p>Faw</p>
+      </div>
+      <div class="brand"><img src="brands-image/00f85f975579edbaa1ed5c663ee5c57ab2c71745.png" alt="Hover">
+        <p>Hover</p>
+      </div>
+      <div class="brand"><img src="brands-image/017a4d132b6f203e6906cdd2e80c824feebfb718.png" alt="Skoda">
+        <p>Lada</p>
+      </div>
+      <div class="brand"><img src="brands-image/02e34debd1878d83e0574390fd9975c717eb97a8.png" alt="Volkswagen">
+        <p>Great Wall</p>
+      </div>
+      <div class="brand"><img src="brands-image/0313d36412b9214b087eb1876e79d6a5431f42ee.png" alt="Toyota">
+        <p>Opel</p>
+      </div>
+      <div class="brand"><img src="brands-image/0ff7a9c36b11453fa92f3e8fe290c8dd6f7bfc96.png" alt="Nissan">
+        <p>Gac</p>
+      </div>
+      <div class="brand"><img src="brands-image/11.png" alt="Renault">
+        <p>Gatsun</p>
+      </div>
+      <div class="brand"><img src="brands-image/10.png" alt="Mazda">
+        <p>Changan</p>
+      </div>
+      <div class="brand"><img src="brands-image/1.jpg" alt="Ford">
+        <p>Kia</p>
+      </div>
+      <div class="brand"><img src="brands-image/19ea7d697d1521697bf14761581ae9ef392953ab.png" alt="Lada">
+        <p>Ravon</p>
+      </div>
+      <div class="brand"><img src="brands-image/1b94e1f49e2f878be32da8e69885cfa625ca1710.png" alt="Chevrolet">
+        <p>Haval</p>
+      </div>
+      <div class="brand"><img src="brands-image/1f3885d7c3726ca5209c5ac56ea9c11860255bac.png" alt="Audi">
+        <p>Lifan</p>
+      </div>
+      <div class="brand"><img src="brands-image/2.png" alt="Mercedes">
+        <p>Brilliance</p>
+      </div>
+      <div class="brand"><img src="brands-image/2a21b68419872bb9d876032f1aa818e2912d41c0.png" alt="BMW">
+        <p>Zotye</p>
+      </div>
+      <div class="brand"><img src="brands-image/3.png" alt="Lexus">
+        <p>Citroen</p>
+      </div>
+      <div class="brand"><img src="brands-image/3139359cdbdfaab6c0203735a8d4181aa0cc47f6.png" alt="Honda">
+        <p>Toyota</p>
+      </div>
+      <div class="brand"><img src="brands-image/3757555961fcedfc38f616707c59944dfb2943e5.png" alt="Subaru">
+        <p>JAC</p>
+      </div>
+      <div class="brand"><img src="brands-image/3a30436344e6f51f5655dad3009f557ad0ebb0f4.png" alt="Mitsubishi">
+        <p>Skoda</p>
+      </div>
+      <div class="brand"><img src="brands-image/4.png" alt="Volvo">
+        <p>Ford</p>
+      </div>
+      <div class="brand"><img src="brands-image/4451e72d9aa1c0de52134d95491c0b3a57b37abb.png" alt="Jaguar">
+        <p>Mazda</p>
+      </div>
+      <div class="brand"><img src="brands-image/46b0aaa7e0151b7766ea8de8e57ac57664165528.png" alt="Porsche">
+        <p>SsangYoung</p>
+      </div>
+      <div class="brand"><img src="brands-image/5.png" alt="Infiniti">
+        <p>Haima</p>
+      </div>
+      <div class="brand"><img src="brands-image/51ed070ea8226b76b7e345d4b6abe484225e4dbf.png" alt="Cadillac">
+        <p>Mitsubishi</p>
+      </div>
+      <div class="brand"><img src="brands-image/5240839540ef2aa9264fda395ddc0708843408f4 (1).png" alt="Jeep">
+        <p>Chery</p>
+      </div>
+      <div class="brand"><img src="brands-image/6.png" alt="Chery">
+        <p>Lifan</p>
+      </div>
+      <div class="brand"><img src="brands-image/7.png" alt="Geely">
+        <p>Peugeot</p>
+      </div>
+      <div class="brand"><img src="brands-image/8.png" alt="Haval">
+        <p>Uaz</p>
+      </div>
+      <div class="brand"><img src="brands-image/9.png" alt="Exeed">
+        <p>Hundai</p>
+      </div>
+      <div class="brand"><img src="brands-image/99e6a96a97b5b0b413da1a4ba23426fdd433018a.png" alt="FAW">
+        <p>Honda</p>
+      </div>
+      <div class="brand"><img src="brands-image/a6124c8adcaf3a443498b50c4492249f1b70d8d4.png" alt="Lifan">
+        <p>DongFeng</p>
+      </div>
+      <div class="brand"><img src="brands-image/abd072c08363e747d263b7484ededa959ac87626.png" alt="New Brand">
+        <p>Cadillac</p>
+      </div>
+      <div class="brand"><img src="brands-image/ba1fb8c67b602d74cd4f16192102ecf11b896cfd.png" alt="Great Wall">
+        <p>Chevrolet</p>
+      </div>
+      <div class="brand"><img src="brands-image/cb152aaddca03896338ecbdabf5128c21fc77d67.png" alt="Dodge">
+        <p>Nissan</p>
+      </div>
+      <div class="brand"><img src="brands-image/Combined-Shape.png" alt="Chrysler">
+        <p>Peugeot</p>
+      </div>
+      <div class="brand"><img src="brands-image/e07919971613a3ad7db8e36689a85d5e3abcf3f0.png" alt="Buick">
+        <p>Volkswagen</p>
+      </div>
+      <div class="brand"><img src="brands-image/e709bd92c785ffb18faddc4d566aac434c0176fa.png" alt="Lincoln">
+        <p>Suzuki</p>
+      </div>
+      <div class="brand"><img src="brands-image/Group.png" alt="Tesla">
+        <p>Renault</p>
+      </div>
+      <div class="brand"><img src="brands-image/5240839540ef2aa9264fda395ddc0708843408f4.png" alt="Mini">
+        <p>CheryExeed</p>
+      </div>
+    </div>
+
+    <div class="filter-panel">
+      <h3>Быстрый подбор авто</h3>
+
+      <div class="price-slider">
+        <label>Цена</label>
+        <input type="range" min="0" max="3000000" value="500000">
+        <span>0 - 500т</span>
+      </div>
+
+      <div class="selects">
+        <select>
+          <option>Тип кузова</option>
+          <option>Sedan</option>
+          <option>SUV</option>
+          <option>Hatchback</option>
+        </select>
+
+        <select>
+          <option>Коробка</option>
+          <option>Automatic</option>
+          <option>Manual</option>
+        </select>
+      </div>
+
+      <button>ПОКАЗАТЬ 73</button>
+    </div>
+  </div>
+
+
+
+  <!-- ==== Car Cards ==== -->
+
+
+  <h1 style="text-align:center; margin: 20px 0;">Автомобили в наличии с ПТС</h1>
+
+  <div class="car-container">
+    <!-- 1 card -->
+    <div class="car-card">
+      <h2>Skoda Octavia<br>1.6 MPI MT Active</h2>
+      <span class="offer">Предложение дня</span>
+      <span class="discount">Выгода до 300 000 ₽</span>
+      <img src="car-cards-image/18ae42d60e69104056641504e2747ac9c774aedb.png" alt="Skoda Octavia" width="300"
+        height="200">
+      <ul class="gifts">
+        <li><i class="fa-solid fa-gift"></i> Оборудование в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> КАСКО в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> Комплект резины в подарок</li>
+      </ul>
+      <p class="price">от 1 615 000 ₽</p>
+      <div class="specs">
+        <span><i class="fa-solid fa-car"></i> 115 л.с.</span>
+        <span><i class="fa-solid fa-gas-pump"></i> 5.3 л/100км</span>
+        <span><i class="fa-solid fa-gauge"></i> 189 км/ч</span>
+        <span><i class="fa-solid fa-stopwatch"></i> 10.3 с</span>
+      </div>
+      <div class="buttons">
+        <button class="reserve">Резерв онлайн</button>
+        <button class="buy">Купить</button>
+        <button class="details" data-car="skoda-octavia">Подробнее</button>
+      </div>
+    </div>
+
+    <!-- Skoda Octavia Modal -->
+    <div id="skoda-octavia-modal" class="car-modal">
+      <div class="car-modal-content">
+        <span class="car-close">&times;</span>
+        <h2>Skoda Octavia 1.6 MPI MT Active</h2>
+        <img src="car-cards-image/18ae42d60e69104056641504e2747ac9c774aedb.png" alt="Skoda Octavia" width="400"
+          height="250">
+        <p>Компактный седан с отличными ходовыми качествами. Идеален для города и длительных поездок. Оснащен
+          современной мультимедийной системой и системами безопасности.</p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <i class="fa-solid fa-car"></i>
+            <span>115 л.с.</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span>5.3 л/100км</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gauge"></i>
+            <span>189 км/ч</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-stopwatch"></i>
+            <span>10.3 с (0-100)</span>
+          </div>
+        </div>
+        <button class="whatsapp-btn" onclick="openWhatsApp('Skoda Octavia')">
+          <i class="fa-brands fa-whatsapp"></i>
+          Узнать подробности в WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- 2 card -->
+    <div class="car-card">
+      <h2>Toyota Camry<br>2.0 MPI MT Active</h2>
+      <span class="offer">Предложение дня</span>
+      <span class="discount">Выгода до 890 000 ₽</span>
+      <img src="car-cards-image/toyota-camry.png" alt="Toyota Camry" width="300" height="200">
+      <ul class="gifts">
+        <li><i class="fa-solid fa-gift"></i> Оборудование в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> КАСКО в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> Комплект резины в подарок</li>
+      </ul>
+      <p class="price">от 1 900 000 ₽</p>
+      <div class="specs">
+        <span><i class="fa-solid fa-car"></i> 210 л.с.</span>
+        <span><i class="fa-solid fa-gas-pump"></i> 4.3 л/100км</span>
+        <span><i class="fa-solid fa-gauge"></i> 220 км/ч</span>
+        <span><i class="fa-solid fa-stopwatch"></i> 10.3 с</span>
+      </div>
+      <div class="buttons">
+        <button class="reserve">Резерв онлайн</button>
+        <button class="buy">Купить</button>
+        <button class="details" data-car="toyota-camry">Подробнее</button>
+      </div>
+    </div>
+
+    <!-- Toyota Camry Modal -->
+    <div id="toyota-camry-modal" class="car-modal">
+      <div class="car-modal-content">
+        <span class="car-close">&times;</span>
+        <h2>Toyota Camry 2.0 MPI MT Active</h2>
+        <img src="car-cards-image/toyota-camry.png" alt="Toyota Camry" width="400" height="250">
+        <p>Популярный кроссовер для всей семьи. Просторный салон, большой багажник и экономичный двигатель. Отличное
+          соотношение цены и качества.</p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <i class="fa-solid fa-car"></i>
+            <span>210 л.с.</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span>4.3 л/100км</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gauge"></i>
+            <span>220 км/ч</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-stopwatch"></i>
+            <span>10.3 с (0-100)</span>
+          </div>
+        </div>
+        <button class="whatsapp-btn" onclick="openWhatsApp('Toyota Camry')">
+          <i class="fa-brands fa-whatsapp"></i>
+          Узнать подробности в WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- 3 card -->
+    <div class="car-card">
+      <h2>Toyota Corolla<br>1.9 MPI MT Active</h2>
+      <span class="offer">Предложение дня</span>
+      <span class="discount">Выгода до 300 000 ₽</span>
+      <img src="car-cards-image/toyota-corolla.png" alt="Toyota Corolla" width="300" height="200">
+      <ul class="gifts">
+        <li><i class="fa-solid fa-gift"></i> Оборудование в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> КАСКО в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> Комплект резины в подарок</li>
+      </ul>
+      <p class="price">от 1 450 000 ₽</p>
+      <div class="specs">
+        <span><i class="fa-solid fa-car"></i> 123 л.с.</span>
+        <span><i class="fa-solid fa-gas-pump"></i> 5.0 л/100км</span>
+        <span><i class="fa-solid fa-gauge"></i> 210 км/ч</span>
+        <span><i class="fa-solid fa-stopwatch"></i> 12.3 с</span>
+      </div>
+      <div class="buttons">
+        <button class="reserve">Резерв онлайн</button>
+        <button class="buy">Купить</button>
+        <button class="details" data-car="toyota-corolla">Подробнее</button>
+      </div>
+    </div>
+
+    <!-- Toyota Corolla Modal -->
+    <div id="toyota-corolla-modal" class="car-modal">
+      <div class="car-modal-content">
+        <span class="car-close">&times;</span>
+        <h2>Toyota Corolla 1.9 MPI MT Active</h2>
+        <img src="car-cards-image/toyota-corolla.png" alt="Toyota Corolla" width="400" height="250">
+        <p>Популярный кроссовер для всей семьи. Просторный салон, большой багажник и экономичный двигатель. Отличное
+          соотношение цены и качества.</p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <i class="fa-solid fa-car"></i>
+            <span>123 л.с.</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span>5.0 л/100км</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gauge"></i>
+            <span>210 км/ч</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-stopwatch"></i>
+            <span>12.3 с (0-100)</span>
+          </div>
+        </div>
+        <button class="whatsapp-btn" onclick="openWhatsApp('Toyota Corolla')">
+          <i class="fa-brands fa-whatsapp"></i>
+          Узнать подробности в WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- 4 card -->
+    <div class="car-card">
+      <h2>Toyota Rav4<br>3.6 MPI MT Active</h2>
+      <span class="offer">Предложение дня</span>
+      <span class="discount">Выгода до 300 000 ₽</span>
+      <img src="car-cards-image/toyota-rav-4.png" alt="Toyota Rav4" width="300" height="200">
+      <ul class="gifts">
+        <li><i class="fa-solid fa-gift"></i> Оборудование в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> КАСКО в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> Комплект резины в подарок</li>
+      </ul>
+      <p class="price">от 2 300 000 ₽</p>
+      <div class="specs">
+        <span><i class="fa-solid fa-car"></i> 230 л.с.</span>
+        <span><i class="fa-solid fa-gas-pump"></i> 8.3 л/100км</span>
+        <span><i class="fa-solid fa-gauge"></i> 250 км/ч</span>
+        <span><i class="fa-solid fa-stopwatch"></i> 2.3 с</span>
+      </div>
+      <div class="buttons">
+        <button class="reserve">Резерв онлайн</button>
+        <button class="buy">Купить</button>
+        <button class="details" data-car="toyota-rav4">Подробнее</button>
+      </div>
+    </div>
+
+    <!-- Toyota Rav4 Modal -->
+    <div id="toyota-rav4-modal" class="car-modal">
+      <div class="car-modal-content">
+        <span class="car-close">&times;</span>
+        <h2>Toyota Rav4 3.6 MPI MT Active</h2>
+        <img src="car-cards-image/toyota-rav-4.png" alt="Toyota Rav4" width="400" height="250">
+        <p>Популярный кроссовер для всей семьи. Просторный салон, большой багажник и экономичный двигатель. Отличное
+          соотношение цены и качества.</p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <i class="fa-solid fa-car"></i>
+            <span>230 л.с.</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span>8.3 л/100км</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gauge"></i>
+            <span>250 км/ч</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-stopwatch"></i>
+            <span>2.3 с (0-100)</span>
+          </div>
+        </div>
+        <button class="whatsapp-btn" onclick="openWhatsApp('Toyota Rav4')">
+          <i class="fa-brands fa-whatsapp"></i>
+          Узнать подробности в WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- 5 card -->
+    <div class="car-card">
+      <h2>Toyota Corolla<br>1.6 MPI MT Active</h2>
+      <span class="offer">Предложение дня</span>
+      <span class="discount">Выгода до 300 000 ₽</span>
+      <img src="car-cards-image/toyota.png" alt="Toyota Corolla" width="300" height="200">
+      <ul class="gifts">
+        <li><i class="fa-solid fa-gift"></i> Оборудование в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> КАСКО в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> Комплект резины в подарок</li>
+      </ul>
+      <p class="price">от 1 615 000 ₽</p>
+      <div class="specs">
+        <span><i class="fa-solid fa-car"></i> 115 л.с.</span>
+        <span><i class="fa-solid fa-gas-pump"></i> 5.3 л/100км</span>
+        <span><i class="fa-solid fa-gauge"></i> 189 км/ч</span>
+        <span><i class="fa-solid fa-stopwatch"></i> 10.3 с</span>
+      </div>
+      <div class="buttons">
+        <button class="reserve">Резерв онлайн</button>
+        <button class="buy">Купить</button>
+        <button class="details" data-car="toyota-corolla-2">Подробнее</button>
+      </div>
+    </div>
+
+    <!-- Toyota Corolla 2 Modal -->
+    <div id="toyota-corolla-2-modal" class="car-modal">
+      <div class="car-modal-content">
+        <span class="car-close">&times;</span>
+        <h2>Toyota Corolla 1.6 MPI MT Active</h2>
+        <img src="car-cards-image/toyota.png" alt="Toyota Corolla" width="400" height="250">
+        <p>Компактный седан с отличными ходовыми качествами. Идеален для города и длительных поездок. Оснащен
+          современной мультимедийной системой и системами безопасности.</p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <i class="fa-solid fa-car"></i>
+            <span>115 л.с.</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span>5.3 л/100км</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gauge"></i>
+            <span>189 км/ч</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-stopwatch"></i>
+            <span>10.3 с (0-100)</span>
+          </div>
+        </div>
+        <button class="whatsapp-btn" onclick="openWhatsApp('Toyota Corolla 1.6')">
+          <i class="fa-brands fa-whatsapp"></i>
+          Узнать подробности в WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- 6 card -->
+    <div class="car-card">
+      <h2>Hundai Creta<br>2.3 MPI MT Active</h2>
+      <span class="offer">Предложение дня</span>
+      <span class="discount">Выгода до 470 000 ₽</span>
+      <img src="car-cards-image/hundai-creta.png" alt="Hundai Creta" width="300" height="200">
+      <ul class="gifts">
+        <li><i class="fa-solid fa-gift"></i> Оборудование в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> КАСКО в подарок</li>
+        <li><i class="fa-solid fa-gift"></i> Комплект резины в подарок</li>
+      </ul>
+      <p class="price">от 1 615 000 ₽</p>
+      <div class="specs">
+        <span><i class="fa-solid fa-car"></i> 115 л.с.</span>
+        <span><i class="fa-solid fa-gas-pump"></i> 5.3 л/100км</span>
+        <span><i class="fa-solid fa-gauge"></i> 189 км/ч</span>
+        <span><i class="fa-solid fa-stopwatch"></i> 10.3 с</span>
+      </div>
+      <div class="buttons">
+        <button class="reserve">Резерв онлайн</button>
+        <button class="buy">Купить</button>
+        <button class="details" data-car="skoda-octavia-2">Подробнее</button>
+      </div>
+    </div>
+
+    <!-- Skoda Octavia 2 Modal -->
+    <div id="skoda-octavia-2-modal" class="car-modal">
+      <div class="car-modal-content">
+        <span class="car-close">&times;</span>
+        <h2>Skoda Octavia 1.6 MPI MT Active</h2>
+        <img src="car-cards-image/hundai-creta.png" alt="Skoda Octavia" width="400" height="250">
+        <p>Компактный седан с отличными ходовыми качествами. Идеален для города и длительных поездок. Оснащен
+          современной мультимедийной системой и системами безопасности.</p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <i class="fa-solid fa-car"></i>
+            <span>115 л.с.</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span>5.3 л/100км</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gauge"></i>
+            <span>189 км/ч</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-stopwatch"></i>
+            <span>10.3 с (0-100)</span>
+          </div>
+        </div>
+        <button class="whatsapp-btn" onclick="openWhatsApp('Skoda Octavia')">
+          <i class="fa-brands fa-whatsapp"></i>
+          Узнать подробности в WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- 7 card -->
+    <div class="car-card more">
+      <h2>Kasko<br>2.0 CRDi</h2>
+      <span class="offer">Семейный</span>
+      <span class="discount">Выгода до 220 000 ₽</span>
+      <img src="car-cards-image/kasco.png" alt="Kasko" width="300" height="200">
+      <ul class="gifts">
+        <li><i class="fa-solid fa-gift"></i> Большой багажник</li>
+        <li><i class="fa-solid fa-gift"></i> Климат-контроль 2-зонный</li>
+        <li><i class="fa-solid fa-gift"></i> Система мониторинга</li>
+      </ul>
+      <p class="price">от 1 990 000 ₽</p>
+      <div class="specs">
+        <span><i class="fa-solid fa-car"></i> 185 л.с.</span>
+        <span><i class="fa-solid fa-gas-pump"></i> 6.5 л/100км</span>
+        <span><i class="fa-solid fa-gauge"></i> 195 км/ч</span>
+        <span><i class="fa-solid fa-stopwatch"></i> 9.9 с</span>
+      </div>
+      <div class="buttons">
+        <button class="reserve">Резерв онлайн</button>
+        <button class="buy">Купить</button>
+        <button class="details" data-car="kasko">Подробнее</button>
+      </div>
+    </div>
+
+    <!-- Kasko Modal -->
+    <div id="kasko-modal" class="car-modal">
+      <div class="car-modal-content">
+        <span class="car-close">&times;</span>
+        <h2>Kasko 2.0 CRDi</h2>
+        <img src="car-cards-image/kasco.png" alt="Kasko" width="400" height="250">
+        <p>Популярный кроссовер для всей семьи. Просторный салон, большой багажник и экономичный двигатель. Отличное
+          соотношение цены и качества.</p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <i class="fa-solid fa-car"></i>
+            <span>185 л.с.</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span>6.5 л/100км</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gauge"></i>
+            <span>195 км/ч</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-stopwatch"></i>
+            <span>9.9 с (0-100)</span>
+          </div>
+        </div>
+        <button class="whatsapp-btn" onclick="openWhatsApp('Kasko')">
+          <i class="fa-brands fa-whatsapp"></i>
+          Узнать подробности в WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- 8 card -->
+    <div class="car-card more">
+      <h2>Osago<br>1.6 T-GDI</h2>
+      <span class="offer">Стильный</span>
+      <span class="discount">Выгода до 180 000 ₽</span>
+      <img src="car-cards-image/osago.png" alt="Osago" width="300" height="200">
+      <ul class="gifts">
+        <li><i class="fa-solid fa-gift"></i> Полный привод</li>
+        <li><i class="fa-solid fa-gift"></i> Круиз-контроль</li>
+        <li><i class="fa-solid fa-gift"></i> Камера 360°</li>
+      </ul>
+      <p class="price">от 2 150 000 ₽</p>
+      <div class="specs">
+        <span><i class="fa-solid fa-car"></i> 177 л.с.</span>
+        <span><i class="fa-solid fa-gas-pump"></i> 7.2 л/100км</span>
+        <span><i class="fa-solid fa-gauge"></i> 200 км/ч</span>
+        <span><i class="fa-solid fa-stopwatch"></i> 9.4 с</span>
+      </div>
+      <div class="buttons">
+        <button class="reserve">Резерв онлайн</button>
+        <button class="buy">Купить</button>
+        <button class="details" data-car="osago">Подробнее</button>
+      </div>
+    </div>
+
+    <!-- Osago Modal -->
+    <div id="osago-modal" class="car-modal">
+      <div class="car-modal-content">
+        <span class="car-close">&times;</span>
+        <h2>Osago 1.6 T-GDI</h2>
+        <img src="car-cards-image/osago.png" alt="Osago" width="400" height="250">
+        <p>Современный кроссовер с агрессивным дизайном. Турбированный двигатель и полный привод. Богатое оснащение и
+          передовые системы помощи.</p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <i class="fa-solid fa-car"></i>
+            <span>177 л.с.</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span>7.2 л/100км</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gauge"></i>
+            <span>200 км/ч</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-stopwatch"></i>
+            <span>9.4 с (0-100)</span>
+          </div>
+        </div>
+        <button class="whatsapp-btn" onclick="openWhatsApp('Osago')">
+          <i class="fa-brands fa-whatsapp"></i>
+          Узнать подробности в WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- 9 card -->
+    <div class="car-card more">
+      <h2>Toyota<br>1.3 DIG-T</h2>
+      <span class="offer">Городской</span>
+      <span class="discount">Выгода до 160 000 ₽</span>
+      <img src="car-cards-image/toyota.png" alt="Toyota" width="300" height="200">
+      <ul class="gifts">
+        <li><i class="fa-solid fa-gift"></i> Мультимедиа NissanConnect</li>
+        <li><i class="fa-solid fa-gift"></i> Система ProPILOT</li>
+        <li><i class="fa-solid fa-gift"></i> Беспроводная зарядка</li>
+      </ul>
+      <p class="price">от 1 780 000 ₽</p>
+      <div class="specs">
+        <span><i class="fa-solid fa-car"></i> 140 л.с.</span>
+        <span><i class="fa-solid fa-gas-pump"></i> 6.1 л/100км</span>
+        <span><i class="fa-solid fa-gauge"></i> 190 км/ч</span>
+        <span><i class="fa-solid fa-stopwatch"></i> 10.5 с</span>
+      </div>
+      <div class="buttons">
+        <button class="reserve">Резерв онлайн</button>
+        <button class="buy">Купить</button>
+        <button class="details" data-car="toyota-dig">Подробнее</button>
+      </div>
+    </div>
+
+    <!-- Toyota DIG Modal -->
+    <div id="toyota-dig-modal" class="car-modal">
+      <div class="car-modal-content">
+        <span class="car-close">&times;</span>
+        <h2>Toyota 1.3 DIG-T</h2>
+        <img src="car-cards-image/toyota.png" alt="Toyota" width="400" height="250">
+        <p>Популярный городской кроссовер. Компактные размеры и просторный салон. Оснащен системами помощи водителю
+          ProPILOT.</p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <i class="fa-solid fa-car"></i>
+            <span>140 л.с.</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span>6.1 л/100км</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-gauge"></i>
+            <span>190 км/ч</span>
+          </div>
+          <div class="spec-item">
+            <i class="fa-solid fa-stopwatch"></i>
+            <span>10.5 с (0-100)</span>
+          </div>
+        </div>
+        <button class="whatsapp-btn" onclick="openWhatsApp('Toyota 1.3 DIG-T')">
+          <i class="fa-brands fa-whatsapp"></i>
+          Узнать подробности в WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="show-more">
+    <button class="show-btn">ПОКАЗАТЬ ЕЩЁ</button>
+  </div>
+
+
+  <div class="collections">
+    <div class="collection-head">
+      <h2>Наши подборки</h2>
+      <span class="all-btn">Все подборки</span>
+      <div class="collection-nav">
+        <button class="slider-prev">&lt;</button>
+        <button class="slider-next">&gt;</button>
+      </div>
+    </div>
+
+    <div class="slider-container">
+      <div class="slider-wrapper">
+        <div class="slide">
+          <div class="gallery-item">
+            <img src="gallery-image/4dddedd9ffe4cf8da3d2137bef7f909f41b65091.jpg" alt="Семейные автомобили">
+            <h4>Семейные автомобили</h4>
+            <button>Посмотреть</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="gallery-item">
+            <img src="gallery-image/a139c33ae8001b69468897acd423648976d9acba.jpg" alt="Автомобили для путешествий">
+            <h4>Автомобили для путешествий</h4>
+            <button>Посмотреть</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="gallery-item">
+            <img src="gallery-image/a1d58796b0db1116c331b7734cad26f4b2227a35.jpg" alt="Городские автомобили">
+            <h4>Городские автомобили</h4>
+            <button>Посмотреть</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="gallery-item">
+            <img src="gallery-image/4fa87201b3e9613e23b39d778e7d8e7ebf2b5e29.jpg" alt="Пикапы">
+            <h4>Пикапы</h4>
+            <button>Посмотреть</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="gallery-item">
+            <img src="gallery-image/buisness.jpeg" alt="Машины для бизнес класса">
+            <h4>Машины для бизнес класса</h4>
+            <button>Посмотреть</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="gallery-item">
+            <img src="gallery-image/95cffab479cdf4e0056e5585045dbde8bd2aa70b.jpg" alt="Внедорожники">
+            <h4>Внедорожники</h4>
+            <button>Посмотреть</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="gallery-item">
+            <img src="gallery-image/fddddcewq.jpg" alt="Машины для такси">
+            <h4>Машины для такси</h4>
+            <button>Посмотреть</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="offer-container">
+    <div class="offer-left">
+      <img src="box-image/b8eda73799dffe9873aa60c4064baa33a3e6f1d4.png" alt="Boxing Glove">
+    </div>
+    <div class="offer-right">
+      <h2>ПЕРЕБЬЕМ ПРЕДЛОЖЕНИЯ ОТ КОНКУРЕНТОВ!</h2>
+      <p class="discount">Скидки <span>от 10 до 25%</span> на стоимость автомобиля</p>
+      <form>
+        <input type="text" placeholder="Ваш телефон">
+        <button type="submit">ПОЛУЧИТЬ ПРЕДЛОЖЕНИЕ</button>
+      </form>
+      <p class="note">
+        Нажимая кнопку "Отправить" Вы даете согласие на обработку своих
+        <a href="#">персональных данных</a>
+      </p>
+    </div>
+  </div>
+  </div>
+
+  <div class="offer-bottom">
+    <h2>Спецпредложения</h2>
+    <div class="collection-nav">
+      <button>&lt;</button>
+      <button>&gt;</button>
+    </div>
+
+    <div class="offer-bottom-box">
+      <div class="offer-item">
+        <img src="offer-image/ae80fa51843c25104fe4e1e6c4078aac5d27af92.jpg" alt="Первый автомобиль">
+        <h4>Первый автомобиль</h4>
+        <p>1,5% по льготной ставке</p>
+        <button class="more-btn">Узнать больше</button>
+      </div>
+
+      <div class="offer-item">
+        <img src="offer-image/8c44b80f1dab017af59664d4b25da31360367110.jpg" alt="Семейный автомобиль">
+        <h4>Семейный автомобиль</h4>
+        <p>1,5% по льготной ставке</p>
+        <button class="more-btn">Узнать больше</button>
+      </div>
+
+      <div class="offer-item">
+        <img src="offer-image/a3eb7df59d82f07d50683e878628acf237b9acca.jpg" alt="Экспресс-кредит">
+        <h4>Экспресс-кредит</h4>
+        <p>1,5% по льготной ставке</p>
+        <button class="more-btn">Узнать больше</button>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+  <div class="credit">
+
+    <div class="credit-left">
+      <h2>Заявка на автокредит</h2>
+
+      <!-- Select -->
+      <select>
+        <option value="">Марка</option>
+      </select>
+      <select>
+        <option value="">Модель</option>
+      </select>
+      <select>
+        <option value="">Комплектация</option>
+      </select>
+
+      <div class="credit-car-image">
+        <img src="credit-image/e799b25bc8fb345bbe5b25f65fd8a19636fcc97e.png" alt="">
+        <span>0</span>
+        <span>0</span>
+        <div class="line"></div>
+        <div class="line-text">
+          <p>Первоначальный взнос</p>
+          <p>Остаток по кредиту</p>
+        </div>
+      </div>
+
+      <div class="credit-time">
+        <p>Сумма кредита, руб</p>
+        <p>0</p>
+      </div>
+      <input type="range" min="0" max="3000000" value="1500000">
+
+      <div class="credit-time">
+        <p>Срок кредита, мес.</p>
+        <p>6 мес.</p>
+      </div>
+      <input type="range" min="0" max="60" value="30">
+
+      <div class="input-price">
+        <p>Первоначальный взнос, руб</p>
+        <input type="text" placeholder="0">
+      </div>
+    </div>
+
+    <div class="credit-log">
+      <h2>Получить выгоду</h2>
+      <p>300 000 ₽</p>
+      <div class="name-form">
+        <input type="text" placeholder="Ваше имя">
+        <input type="tel" placeholder="Ваш телефон">
+        <button>ПОЛУЧИТЬ ПРЕДЛОЖЕНИЕ</button>
+        <div class="log-p">
+          <p>Нажимая кнопку "Получить скидку" Вы даете согласие на обработку своих
+            <a href="#">персональных данных</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <!-- ----bank---- -->
+
+  <div class="bank">
+    <h2>Банки-партнеры</h2>
+    <div class="bank-logos">
+      <div class="bank-item">
+        <img src="bank-image/8a5bf95dbe15f756615a70bab353fad242ba2545.png" alt="АПРОФА СТРАХОВАНИЕ">
+      </div>
+      <div class="bank-item">
+        <img src="bank-image/cdfdef82061421e98c6e8d7907b86733d68b5538.png" alt="ВСК СТРАХОВОЙ ДОМ">
+      </div>
+      <div class="bank-item">
+        <img src="bank-image/d06f7c941e571e199d26ddaf8d7c7fbfb5239ccb.png" alt="СОВКОМБАНК СТРАХОВАНИЕ">
+      </div>
+      <div class="bank-item">
+        <div class="text-logo">РОСГОССТРАХ</div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <!--------------- TRUST ----------- -->
+  <div class="trust">
+    <div class="trust-header">
+      <h1>Нам доверяют</h1>
+      <div class="trust-controls">
+        <button class="trust-prev">&lt;</button>
+        <button class="trust-next">&gt;</button>
+      </div>
+    </div>
+
+    <div class="trust-container">
+      <div class="trust-card">
+        <h3>Сайт отзовик</h3>
+        <p>Название автосалона</p>
+        <div class="trust-info">
+          <p>Рекомендуют 90%</p>
+        </div>
+        <div class="trust-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <span>4.5</span>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <h3>Сайт отзовик</h3>
+        <p>Название автосалона</p>
+        <div class="trust-info">
+          <p>Рекомендуют 90%</p>
+        </div>
+        <div class="trust-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <span>4.5</span>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <h3>Сайт отзовик</h3>
+        <p>Название автосалона</p>
+        <div class="trust-info">
+          <p>Рекомендуют 90%</p>
+        </div>
+        <div class="trust-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <span>4.5</span>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <h3>Сайт отзовик</h3>
+        <p>Название автосалона</p>
+        <div class="trust-info">
+          <p>Рекомендуют 90%</p>
+        </div>
+        <div class="trust-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <span>4.5</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="platform-reviews">
+    <div class="platform-card">
+      <div class="platform-header">
+        <div class="platform-icon">
+          <i class="fa-solid fa-map-marker-alt"></i>
+        </div>
+        <div class="platform-title">
+          <h2>Яндекс Карты</h2>
+          <p>Название автосалона</p>
+        </div>
+      </div>
+      <div class="platform-rating">
+        <p>Рекомендуют 90%</p>
+        <div class="platform-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <span>4.5</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-card">
+      <div class="platform-header">
+        <div class="platform-icon">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <div class="platform-title">
+          <h2>Google Maps</h2>
+          <p>Название автосалона</p>
+        </div>
+      </div>
+      <div class="platform-rating">
+        <p>Рекомендуют 90%</p>
+        <div class="platform-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <span>4.5</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <section class="reviews">
+    <h2 class="reviews-title">Отзывы</h2>
+
+    <div class="reviews-container">
+      <!-- Отзыв 1 -->
+      <div class="review-card">
+        <div class="watch">
+          <button><i class="fa-brands fa-youtube"></i></button>
+        </div>
+        <h3 class="review-author">Сергей Васильев</h3>
+        <div class="review-content">
+          <p class="review-text">«Я нахожусь в салоне ALTERA, всем советую, хороший коллектив, добрые люди,
+            приветствуют, это не обман, вам гарантия 100 % точно, чисто от меня, приезжайте! Мы приехали приобрести
+            автомобиль в салон ALTERA...»</p>
+          <a href="#" class="review-more">Подробнее</a>
+        </div>
+      </div>
+
+      <!-- Отзыв 2 -->
+      <div class="review-card">
+        <div class="watch">
+          <button><i class="fa-brands fa-youtube"></i></button>
+        </div>
+        <h3 class="review-author">Сергей Васильев</h3>
+        <div class="review-content">
+          <p class="review-text">«Я нахожусь в салоне ALTERA, всем советую, хороший коллектив, добрые люди,
+            приветствуют, это не обман, вам гарантия 100 % точно, чисто от меня, приезжайте! Мы приехали приобрести
+            автомобиль в салон ALTERA...»</p>
+          <a href="#" class="review-more">Подробнее</a>
+        </div>
+      </div>
+
+      <!-- Отзыв 3 -->
+      <div class="review-card">
+        <div class="watch">
+          <button><i class="fa-brands fa-youtube"></i></button>
+        </div>
+        <h3 class="review-author">Сергей Васильев</h3>
+        <div class="review-content">
+          <p class="review-text">«Я нахожусь в салоне ALTERA, всем советую, хороший коллектив, добрые люди,
+            приветствуют, это не обман, вам гарантия 100 % точно, чисто от меня, приезжайте! Мы приехали приобрести
+            автомобиль в салон ALTERA...»</p>
+          <a href="#" class="review-more">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="about" id="about">
+    <h1>О компании</h1>
+    <p>Мы располагаем огромной торговой площадкой более 5000 квадратных метров, у нас в наличии не менее 200 автомобилей
+      как отечественного, так и иностранного производства. В штате автосалона «Альтера» работают настоящие
+      профессионалы, которые знают особенности каждого конкретного автомобиля.</p>
+
+    <div class="about-image">
+<video autoplay muted loop playsinline>
+  <source src="video/6036412_Team_Business_1280x720.mp4" type="video/mp4">
+  <p>Ваш браузер не поддерживает видео.</p>
+</video>
+    </div>
+  </div>
+
+
+
+  <div class="blog">
+    <!-- ------------- -->
+    <div class="blog-header">
+      <h2>Блог</h2>
+      <span>Все стстьи</span>
+      <div class="next-prev">
+        <button>&lt;</button>
+        <button>&gt;</button>
+      </div>
+    </div>
+    <!-- ------- -->
+    <div class="blog-image">
+
+      <!-- 1 -->
+      <div class="blog-card">
+        <img src="blog-image/a139c33ae8001b69468897acd423648976d9acba (1).jpg" alt="">
+        <div class="blog-image-description">
+          <h6>25 октября</h6>
+          <b>Тест Skoda Karoq Scout - городской карлик или настоящий скайт</b>
+        </div>
+      </div>
+
+
+      <!-- 2 -->
+      <div class="blog-card">
+        <img src="blog-image/a139c33ae8001b69468897acd423648976d9acba (1).jpg" alt="">
+        <div class="blog-image-description">
+          <h6>25 октября</h6>
+          <b>Тест Skoda Karoq Scout - городской карлик или настоящий скайт</b>
+        </div>
+      </div>
+
+
+      <!-- 3 -->
+      <div class="blog-card">
+        <img src="blog-image/a139c33ae8001b69468897acd423648976d9acba (1).jpg" alt="">
+        <div class="blog-image-description">
+          <h6>25 октября</h6>
+          <b>Тест Skoda Karoq Scout - городской карлик или настоящий скайт</b>
+        </div>
+      </div>
+
+
+      <!-- 4 -->
+      <div class="blog-card">
+        <img src="blog-image/a139c33ae8001b69468897acd423648976d9acba (1).jpg" alt="">
+        <div class="blog-image-description">
+          <h6>25 октября</h6>
+          <b>Тест Skoda Karoq Scout - городской карлик или настоящий скайт</b>
+        </div>
+      </div>
+
+
+    </div>
+
+  </div>
+
+
+
+  <div class="car-salon">
+    <div class="car-text">
+      <b>Автосалон</b>
+      <h3>Трейд-ин</h3>
+      <h3>Покупка</h3>
+    </div>
+
+    <div class="about-car">
+      <h1>Об автосалоне ABC</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar auctor tellus, id volutpat dui
+        dictum vitae. Sed ac mauris nisi. Maecenas quis sollicitudin dolor, eget molestie dolor. Vivamus sed magna
+        euismod, iaculis eros vitae, vehicula justo. Ut id consequat risus, vitae accumsan ligula. Proin egestas odio
+        sit amet laoreet vulputate. Suspendisse vitae vestibulum quam. Vivamus lectus justo, bibendum at laoreet vel,
+        rhoncus nec sem. Phasellus at mollis magna, in bibendum massa. Praesent malesuada sit amet nibh ut vestibulum.
+        Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla iaculis a orci sit amet iaculis. Nulla in
+        magna posuere nunc pharetra faucibus. Phasellus id enim libero.</p>
+    </div>
+
+  </div>
+
+
+  <iframe
+    src="https://yandex.ru/map-widget/v1/?ll=37.511814%2C55.597073&z=17&mode=whatshere&whatshere%5Bpoint%5D=37.511814%2C55.597073"
+    width="100%" height="400" frameborder="0"></iframe>
+
+
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-section">
+        <h3>КАТАЛОГ АВТО</h3>
+        <ul class="footer-links">
+          <li><a href="#">АВТО С ПРОБЕГОМ</a></li>
+          <li><a href="#">КРЕДИТ И РАССРОЧКА</a></li>
+          <li><a href="#">СПЕЦПРЕДЛОЖЕНИЯ</a></li>
+          <li><a href="#">ТАКСИ В КРЕДИТ</a></li>
+          <li><a href="#">КАТАЛОГ АВТО Подробнее</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>КАТАЛОГ АВТО</h3>
+        <ul class="footer-links">
+          <li><a href="#">Kia</a></li>
+          <li><a href="#">Hyundai</a></li>
+          <li><a href="#">Skoda</a></li>
+          <li><a href="#">Volkswagen</a></li>
+          <li><a href="#">Toyota</a></li>
+          <li><a href="#">Другие марки</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>КРЕДИТ И РАССРОЧКА</h3>
+        <ul class="footer-links">
+          <li><a href="#">Выгодные условия</a></li>
+          <li><a href="#">Онлайн-заявка</a></li>
+          <li><a href="#">Требования</a></li>
+          <li><a href="#">Калькулятор</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>КОНТАКТЫ</h3>
+        <div class="contact-info">
+          <p><i class="fas fa-map-marker-alt"></i> Россия, Москва, ЗВКМ МКАД, 65с1</p>
+          <p><i class="fas fa-phone"></i> +7 (495) 292-18-67</p>
+          <p><i class="fas fa-mobile-alt"></i> +7 (690) 551-94-31</p>
+          <p><i class="fas fa-clock"></i> Ежедневно с 08:00 до 21:00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-middle">
+      <div class="brands-column">
+        <h4>KIA</h4>
+        <div class="brands-list">
+          Picanto (2020), Sorento 2019, Sorento Prime, Sportage New, Rio 2019, Pro Ceed, Mohave 2019, Rio X-Line,
+          Stinger (2020), Optima NEW, Ceed 2020, Cerato 2020, K900, Ceed SW 2020, Soul, Seltica, XCeed, K5, Rio,
+          Sorento, Mohave, Rio X, Carnival, Picanto, Stinger, Cerato, Ceed, Ceed SW
+        </div>
+      </div>
+
+      <div class="brands-column">
+        <h4>HYUNDAI</h4>
+        <div class="brands-list">
+          i30, Solaris 2019, Santa Fe 2020, Tucson 2020, H1, Elantra 2019, Sonata, Solaris, Creta 2020, Tucson N Line,
+          Elantra, Palisade, Santa Fe, Tucson, Creta
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-middle">
+      <div class="brands-column">
+        <h4>SKODA</h4>
+        <div class="brands-list">
+          Octavia 2019, Kodiaq 2020, Rapid 2019, Kodiaq Scout, Kodiaq Sportline, Superb New, Superb Combi New, Superb
+          Sportline, Karoq, Rapid, Octavia RS, Kodiaq
+        </div>
+      </div>
+
+      <div class="brands-column">
+        <h4>VOLKSWAGEN</h4>
+        <div class="brands-list">
+          Golf (2020), Polo 2019, Passat 2019, Tiguan 2019, Jetta 2019, Touareg, Teramont (2020), Amarok, Passat, Jetta,
+          Polo, Arteon
+        </div>
+      </div>
+    </div>
+
+    <div class="taxi-section">
+      <h4>АВТО ПОД ТАКСИ</h4>
+      <div class="taxi-models">
+        Hyundai Solaris, Skoda Octavia, Volkswagen Polo, Hyundai Solaris, Skoda Octavia, Volkswagen Polo, Hyundai
+        Solaris, Skoda Octavia, Volkswagen Polo, Hyundai Solaris, Skoda Octavia, Volkswagen Polo
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        5.0
+      </div>
+
+      <div class="copyright">
+        © 2021 Автосалон "ABC AUTO". Официальный дилер
+      </div>
+
+      <div class="footer-disclaimer">
+        Обращаем Ваше внимание на том, что данный интернет сайт носит исключительно информационный характер и не
+        является публичной офертой, определяемой положениями Статьи 437 Гражданского кодекса Российской Федерации.
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <script src="js.js"></script>
+</body>
+
+</html>
